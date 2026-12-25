@@ -1,0 +1,17 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Spyder / IDE settings
+.spyproject/
+.vscode/
+.idea/
+
+# OS junk files
+.DS_Store
+Thumbs.db
