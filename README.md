@@ -4,7 +4,7 @@ An end-to-end Python NLP pipeline that extracts real customer reviews from the G
 
 ## 📌 Project Overview
 1. **Data Collection (`scrape_reviews.py`):** Uses `google-play-scraper` to fetch 500 recent user reviews and 1–5 star ratings for the Udemy Android app (`com.udemy.android`).
-2. **Ground-Truth Mapping (`sentiment_analysis.py`):** Maps user star ratings (`1–2` = Negative, `3` = Neutral, `4–5` = Positive) to evaluate model performance.
+2. **Ground-Truth Mapping (`sentiment analysis.py`):** Maps user star ratings (`1–2` = Negative, `3` = Neutral, `4–5` = Positive) to evaluate model performance.
 3. **Sentiment Scoring:** Applies NLTK's **VADER (`SentimentIntensityAnalyzer`)** on raw review text to preserve punctuation and capitalization cues, converting compound polarity scores (`-1` to `+1`) into sentiment labels.
 4. **NLTK Text Preprocessing:** Cleans review text via lowercasing, regex punctuation/number removal, word tokenization (`word_tokenize`), stopword filtering (`stopwords`), and lemmatization (`WordNetLemmatizer`) to extract top customer keywords.
 
